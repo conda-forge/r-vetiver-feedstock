@@ -3,7 +3,7 @@
 
 package:
   name: r-vetiver
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 97bfe381e3194f98c30e0dce9a1c99b1e5ce9662811b57d506b9bf6e1869d6ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
